@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# logs and local output
+*.log
+lint_output.txt
+build_error.log
+
+# production
+dist/
+
+# misc
+.DS_Store
+Thumbs.db
+
+# editor settings
+.vscode/
+
+# typecheck / build caches
+*.tsbuildinfo
+.turbo/
+.eslintcache
